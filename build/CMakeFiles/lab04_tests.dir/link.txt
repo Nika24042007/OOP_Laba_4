@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=address CMakeFiles/lab04_tests.dir/test_figures.cpp.o -o lab04_tests  libfigures_lib.a lib/libgtest_main.a lib/libgtest.a 

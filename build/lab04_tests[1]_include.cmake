@@ -1,0 +1,5 @@
+if(EXISTS "/home/oem/Desktop/MAI/Semest 3/OOP/OOP_Laba_4/build/lab04_tests[1]_tests.cmake")
+  include("/home/oem/Desktop/MAI/Semest 3/OOP/OOP_Laba_4/build/lab04_tests[1]_tests.cmake")
+else()
+  add_test(lab04_tests_NOT_BUILT lab04_tests_NOT_BUILT)
+endif()

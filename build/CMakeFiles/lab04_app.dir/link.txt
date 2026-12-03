@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=address CMakeFiles/lab04_app.dir/main.cpp.o -o lab04_app  libfigures_lib.a 
