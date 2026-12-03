@@ -19,7 +19,7 @@
 
 ## Структура проекта
 OOP_Laba_4/
-├── CMakeLists.txt                    # Конфигурация сборки CMake
+├── CMakeLists.txt                    # Конфигурация сборки CMake\n
 ├── Shape.h                           # Абстрактный базовый класс
 ├── Circle.h                          # Заголовочный файл класса Circle
 ├── Circle.cpp                        # Реализация класса Circle
